@@ -1,6 +1,6 @@
 import { lazy, Suspense } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight, GraduationCap, Award, BookOpen } from 'lucide-react';
+import { ArrowRight, GraduationCap, Award, BookOpen, Download } from 'lucide-react';
 import MagneticButton from '../components/MagneticButton';
 import profileData from '../profile.json';
 
@@ -91,6 +91,18 @@ export default function Hero() {
             >
               About Me
             </MagneticButton>
+
+            <motion.a
+              href="/Phan_Bao_Duy_Backend_Intern_CV.pdf"
+              download="Phan_Bao_Duy_Backend_Intern_CV.pdf"
+              whileHover={{ y: -2 }}
+              whileTap={{ scale: 0.98 }}
+              className="py-3 px-8 bg-transparent text-primary font-sora font-semibold text-[10px] tracking-widest uppercase rounded-sm btn-editorial-outline transition-all cursor-pointer flex items-center gap-2"
+              aria-label="Download Phan Bao Duy's Backend Intern CV as a PDF"
+            >
+              Download CV
+              <Download size={12} aria-hidden="true" />
+            </motion.a>
           </motion.div>
         </motion.div>
 
