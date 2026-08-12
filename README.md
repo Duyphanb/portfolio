@@ -44,7 +44,3 @@ npm run preview
 ```
 
 Vercel uses `npm run build` and serves the generated `dist` directory.
-
-## Design provenance
-
-The visual foundation was adapted from the public repository [TranGiaHuy77777/portfolio-pack-TranGiaHuy](https://github.com/TranGiaHuy77777/portfolio-pack-TranGiaHuy), commit `80471ac`, then rewritten for Phan Bảo Duy's verified CV content and projects.

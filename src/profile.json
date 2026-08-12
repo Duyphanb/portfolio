@@ -31,34 +31,32 @@
     }
   ],
   "skills": {
-    "frontend": [
+    "languages": [
       { "name": "Java", "level": "Core" },
       { "name": "SQL", "level": "Core" },
-      { "name": "JavaScript / TypeScript", "level": "Applied" },
-      { "name": "React", "level": "Working" }
+      { "name": "JavaScript / TypeScript", "level": "Applied" }
     ],
     "backend": [
       { "name": "Spring Boot", "level": "Core" },
-      { "name": "RESTful APIs", "level": "Core" },
+      { "name": "REST APIs", "level": "Core" },
       { "name": "Spring Data JPA", "level": "Applied" },
       { "name": "Spring Security", "level": "Applied" },
-      { "name": "JWT / OAuth2", "level": "Applied" },
-      { "name": "Maven", "level": "Working" }
+      { "name": "JWT / OAuth2", "level": "Applied" }
     ],
-    "tools": [
-      { "name": "Microsoft SQL Server", "level": "Core" },
+    "dataAndAI": [
+      { "name": "SQL Server", "level": "Core" },
       { "name": "PostgreSQL", "level": "Applied" },
       { "name": "Redis", "level": "Working" },
       { "name": "LangChain4j", "level": "Applied" },
-      { "name": "Google Gemini", "level": "Applied" },
-      { "name": "RAG & Vector Embeddings", "level": "Applied" }
+      { "name": "Gemini", "level": "Applied" },
+      { "name": "RAG", "level": "Applied" }
     ],
-    "ai": [
+    "devops": [
       { "name": "Git & GitHub", "level": "Core" },
-      { "name": "Docker & Docker Compose", "level": "Applied" },
+      { "name": "Docker", "level": "Applied" },
       { "name": "GitHub Actions", "level": "Applied" },
       { "name": "CI/CD", "level": "Applied" },
-      { "name": "Azure SQL Database", "level": "Working" },
+      { "name": "Azure", "level": "Working" },
       { "name": "Vercel", "level": "Working" }
     ]
   },

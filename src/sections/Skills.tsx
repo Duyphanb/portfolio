@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Layout, Server, Wrench, Sparkles, Award } from 'lucide-react';
+import { CloudCog, Code2, Database, Server, Award } from 'lucide-react';
 import profileData from '../profile.json';
 
 const getSkillIcon = (name: string) => {
@@ -210,25 +210,24 @@ const getSkillIcon = (name: string) => {
 };
 
 const skillDescriptions: Record<string, string> = {
-  'React': 'High-performance components design, clean declarative hooks, state synchronization, and performance auditing.',
-  'TypeScript': 'Rigorous compile-time checking, generics contract modeling, type narrowing, and advanced interface typing.',
+  'JavaScript / TypeScript': 'Typed frontend integration, API consumption, component behavior, and maintainable client-side code.',
   'Java': 'Primary language for backend business logic, object-oriented design, testing, and service development.',
   'Spring Boot': 'REST services, validation, persistence, security, configuration, and production-oriented backend workflows.',
-  'RESTful APIs': 'HTTP/JSON contracts with validation, authorization, predictable errors, and test coverage.',
-  'Microsoft SQL Server': 'Relational schema design, JPA persistence, migrations, and Azure SQL deployment experience.',
+  'REST APIs': 'HTTP/JSON contracts with validation, authorization, predictable errors, and test coverage.',
+  'SQL Server': 'Relational schema design, JPA persistence, migrations, and Azure SQL deployment experience.',
   'LangChain4j': 'Document ingestion, embeddings, retrieval filters, conversational memory, citations, and Gemini integration.',
   'Git & GitHub': 'Feature branches, pull requests, collaborative delivery, and CI pipeline automation.',
-  'Docker & Docker Compose': 'Reproducible local infrastructure and service validation for multi-container systems.'
+  'Docker': 'Reproducible local infrastructure, image builds, and service validation for containerized systems.'
 };
 
 export default function Skills() {
-  const [activeTab, setActiveTab] = useState<'frontend' | 'backend' | 'tools' | 'ai'>('backend');
+  const [activeTab, setActiveTab] = useState<'languages' | 'backend' | 'dataAndAI' | 'devops'>('backend');
 
   const tabs = [
-    { id: 'frontend', label: 'Languages', icon: <Layout size={14} /> },
+    { id: 'languages', label: 'Languages', icon: <Code2 size={14} /> },
     { id: 'backend', label: 'Backend', icon: <Server size={14} /> },
-    { id: 'tools', label: 'Data & AI', icon: <Wrench size={14} /> },
-    { id: 'ai', label: 'DevOps', icon: <Sparkles size={14} /> },
+    { id: 'dataAndAI', label: 'Data & AI', icon: <Database size={14} /> },
+    { id: 'devops', label: 'DevOps', icon: <CloudCog size={14} /> },
   ] as const;
 
   return (
@@ -277,7 +276,7 @@ export default function Skills() {
               className="grid grid-cols-1 md:grid-cols-3 gap-5"
             >
               {profileData.skills[activeTab].map((skill, index) => {
-                const isFeatured = index === 0 || (activeTab === 'frontend' && index === 2) || (activeTab === 'backend' && index === 1);
+                const isFeatured = index === 0 || (activeTab === 'languages' && index === 2) || (activeTab === 'backend' && index === 1);
                 const desc = skillDescriptions[skill.name];
                 
                 return (
