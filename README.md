@@ -2,15 +2,26 @@
 
 Personal portfolio for Backend Internship and OJT Fall 2026 applications.
 
-## Profile
+**Live website:** [phan-bao-duy-portfolio.vercel.app](https://phan-bao-duy-portfolio.vercel.app)
 
-- Java / Spring Boot backend development
-- REST APIs, Spring Data JPA, Spring Security, JWT/OAuth2
-- Microsoft SQL Server, PostgreSQL, Redis
-- LangChain4j, Google Gemini, RAG, vector embeddings
-- Docker, Docker Compose, GitHub Actions, CI/CD, Azure SQL Database, Vercel
+![Portfolio preview](./public/portfolio-preview.png)
 
-## Featured work
+## Highlights
+
+- Responsive project showcase and engineering journey
+- Java, Spring Boot, REST API, security, database, RAG, and CI/CD profile
+- Architecture details for FCMS and the self-hosted VoD platform
+- Direct GitHub and contact links
+
+## Tech stack
+
+- React 19 and TypeScript
+- Vite and Tailwind CSS
+- Framer Motion
+- React Three Fiber and Three.js
+- Vercel
+
+## Featured projects
 
 - [FPTU Club Management System](https://github.com/lehoanglong192965/FPTCLB_Managerment)
 - [Self-hosted Video-on-Demand Platform](https://github.com/Duyphanb/Self-hosted-VoD-Platform)
@@ -18,11 +29,13 @@ Personal portfolio for Backend Internship and OJT Fall 2026 applications.
 ## Run locally
 
 ```bash
+git clone https://github.com/Duyphanb/portfolio.git
+cd portfolio
 npm install
 npm run dev
 ```
 
-Production validation:
+## Validate a production build
 
 ```bash
 npm run lint
@@ -30,12 +43,7 @@ npm run build
 npm run preview
 ```
 
-## Deployment
-
-This is a Vite single-page application. Vercel can deploy it with the default Vite settings:
-
-- Build command: `npm run build`
-- Output directory: `dist`
+Vercel uses `npm run build` and serves the generated `dist` directory.
 
 ## Design provenance
 

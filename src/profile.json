@@ -118,7 +118,7 @@
       "title": "FPTU Club Management System",
       "subtitle": "A full-stack university platform for club operations, event workflows, reporting, and permission-aware knowledge retrieval.",
       "subject": "Java 21, Spring Boot, RAG",
-      "cover": "/projects/fcms-cover.png",
+      "cover": "/projects/fcms-cover.jpg",
       "role": "Backend Developer",
       "businessGoal": "Unify club registration, user administration, event reporting, and institutional knowledge access in one secure system for students and staff.",
       "challenges": "Protecting APIs and retrieved knowledge by user permissions while coordinating complex workflows, reliable document ingestion, conversational context, citations, retries, and auditable AI behavior.",
