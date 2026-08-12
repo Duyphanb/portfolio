@@ -1,0 +1,159 @@
+{
+  "name": "Phan Bảo Duy",
+  "shortName": "BẢO DUY",
+  "role": "Java Backend Developer",
+  "focus": "Backend",
+  "tagline": "Building secure backend systems, practical AI integrations, and reliable delivery pipelines.",
+  "about": "Software Engineering student with hands-on backend development experience using Java, Spring Boot, REST APIs, and SQL Server. I focus on secure business workflows, applied RAG systems, and end-to-end engineering ownership.",
+  "positioning": "Backend Developer Intern — Java / Spring Boot",
+  "contact": {
+    "email": "baoduy214365@gmail.com",
+    "phone": "+84 89 603 0905",
+    "location": "Ho Chi Minh City, Vietnam",
+    "github": "https://github.com/Duyphanb",
+    "avatar": "/avatar.png"
+  },
+  "stats": [
+    {
+      "value": "FPT University",
+      "label": "Software Engineering",
+      "description": "Bachelor's student at FPT University Ho Chi Minh City."
+    },
+    {
+      "value": "Backend",
+      "label": "Primary Focus",
+      "description": "Java 21, Spring Boot, REST APIs, security, and relational databases."
+    },
+    {
+      "value": "Fall 2026",
+      "label": "OJT Availability",
+      "description": "Semester 6 — On-the-Job Training and ready for a Backend Internship."
+    }
+  ],
+  "skills": {
+    "frontend": [
+      { "name": "Java", "level": "Core" },
+      { "name": "SQL", "level": "Core" },
+      { "name": "JavaScript / TypeScript", "level": "Applied" },
+      { "name": "React", "level": "Working" }
+    ],
+    "backend": [
+      { "name": "Spring Boot", "level": "Core" },
+      { "name": "RESTful APIs", "level": "Core" },
+      { "name": "Spring Data JPA", "level": "Applied" },
+      { "name": "Spring Security", "level": "Applied" },
+      { "name": "JWT / OAuth2", "level": "Applied" },
+      { "name": "Maven", "level": "Working" }
+    ],
+    "tools": [
+      { "name": "Microsoft SQL Server", "level": "Core" },
+      { "name": "PostgreSQL", "level": "Applied" },
+      { "name": "Redis", "level": "Working" },
+      { "name": "LangChain4j", "level": "Applied" },
+      { "name": "Google Gemini", "level": "Applied" },
+      { "name": "RAG & Vector Embeddings", "level": "Applied" }
+    ],
+    "ai": [
+      { "name": "Git & GitHub", "level": "Core" },
+      { "name": "Docker & Docker Compose", "level": "Applied" },
+      { "name": "GitHub Actions", "level": "Applied" },
+      { "name": "CI/CD", "level": "Applied" },
+      { "name": "Azure SQL Database", "level": "Working" },
+      { "name": "Vercel", "level": "Working" }
+    ]
+  },
+  "timeline": [
+    {
+      "period": "Phase 1: Understand",
+      "title": "Business Workflows & Access Rules",
+      "description": "Translate registration, event, reporting, and knowledge-sharing requirements into clear backend contracts and role-aware data flows."
+    },
+    {
+      "period": "Phase 2: Engineer",
+      "title": "Secure APIs & Data Integrity",
+      "description": "Build Spring Boot services with validation, persistence, authentication, authorization, migrations, and observable failure handling."
+    },
+    {
+      "period": "Phase 3: Deliver",
+      "title": "Testing, CI/CD & Deployment",
+      "description": "Support the complete path from pull request and automated tests to Docker validation, cloud configuration, and production deployment."
+    }
+  ],
+  "experience": [
+    {
+      "company": "FPT University Ho Chi Minh City",
+      "role": "Software Engineering Student",
+      "period": "2024 - Present",
+      "highlights": [
+        "Built a backend-first foundation in Java, Spring Boot, REST APIs, SQL, security, testing, and collaborative Git workflows.",
+        "Applied software engineering practices through team projects, technical documentation, pull requests, and production deployment work.",
+        "Currently in Semester 6 and preparing for On-the-Job Training in Fall 2026."
+      ]
+    },
+    {
+      "company": "FPTU Club Management System (FCMS)",
+      "role": "Backend Developer — Team Project",
+      "period": "Jun 2026 - Jul 2026",
+      "highlights": [
+        "Developed backend modules for club registration, automated event-report generation, user administration, and authentication.",
+        "Designed an end-to-end RAG assistant with document ingestion, chunking, permission-aware retrieval, conversational memory, citations, fallback handling, and audit logging.",
+        "Authored the majority of the project's automated tests and collaborated through feature branches and pull requests.",
+        "Handled deployment configuration across Azure App Service, Azure SQL Database, and Vercel."
+      ]
+    },
+    {
+      "company": "Self-hosted Video-on-Demand Platform",
+      "role": "Personal Project — In Progress",
+      "period": "Jul 2026 - Present",
+      "highlights": [
+        "Architected a self-hosted VoD platform with Java 21, Spring Boot, PostgreSQL, Redis, MinIO, RabbitMQ, FFmpeg, and React/TypeScript.",
+        "Built GitHub Actions validation for backend and worker tests, Docker image builds, Docker Compose checks, and Flyway migration verification.",
+        "Established a documentation-first SDLC baseline with architecture, non-functional requirements, backlog, acceptance criteria, and Definition of Done."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "fcms",
+      "title": "FPTU Club Management System",
+      "subtitle": "A full-stack university platform for club operations, event workflows, reporting, and permission-aware knowledge retrieval.",
+      "subject": "Java 21, Spring Boot, RAG",
+      "cover": "/projects/fcms-cover.png",
+      "role": "Backend Developer",
+      "businessGoal": "Unify club registration, user administration, event reporting, and institutional knowledge access in one secure system for students and staff.",
+      "challenges": "Protecting APIs and retrieved knowledge by user permissions while coordinating complex workflows, reliable document ingestion, conversational context, citations, retries, and auditable AI behavior.",
+      "learnings": "Strengthened ownership across business logic, Spring Security, data persistence, testing, RAG architecture, team Git workflows, and cloud deployment configuration.",
+      "techStack": ["Java 21", "Spring Boot", "Spring Data JPA", "Spring Security", "SQL Server", "Redis", "LangChain4j", "Google Gemini", "React", "Azure", "Vercel"],
+      "downloadPath": "",
+      "github": "https://github.com/lehoanglong192965/FPTCLB_Managerment",
+      "demo": "",
+      "gallery": [
+        { "type": "architecture", "title": "Backend Workflow Architecture", "description": "REST APIs coordinate registration, administration, event, reporting, and knowledge-archive modules." },
+        { "type": "rag", "title": "Permission-aware RAG Pipeline", "description": "Document ingestion, chunking, embeddings, metadata filters, conversational memory, citations, retries, and audit tracking." },
+        { "type": "security", "title": "Authentication & Authorization", "description": "JWT/OAuth2 and role-aware checks protect APIs, club data, and retrieval results." },
+        { "type": "delivery", "title": "Testing & Cloud Delivery", "description": "Automated Spring tests and deployment configuration for Azure App Service, Azure SQL Database, and Vercel." }
+      ]
+    },
+    {
+      "id": "self-hosted-vod",
+      "title": "Self-hosted Video-on-Demand Platform",
+      "subtitle": "An in-progress modular platform for media ingestion, asynchronous transcoding, catalog management, and streaming delivery.",
+      "subject": "Personal Project — In Progress",
+      "cover": "/projects/vod-cover.svg",
+      "role": "Backend & Platform Developer",
+      "businessGoal": "Create a reproducible self-hosted video platform whose architecture, infrastructure, delivery pipeline, and acceptance criteria are explicit from the start.",
+      "challenges": "Coordinating storage, queues, background workers, schema migrations, service health, and reproducible local infrastructure before expanding product features.",
+      "learnings": "Practiced documentation-first engineering, modular backend design, container orchestration, asynchronous media processing, CI security checks, and database migration validation.",
+      "techStack": ["Java 21", "Spring Boot", "PostgreSQL", "Redis", "MinIO", "RabbitMQ", "FFmpeg", "Docker Compose", "GitHub Actions", "Flyway", "React", "TypeScript"],
+      "downloadPath": "",
+      "github": "https://github.com/Duyphanb/Self-hosted-VoD-Platform",
+      "demo": "",
+      "gallery": [
+        { "type": "architecture", "title": "Modular Platform Architecture", "description": "Auth, catalog, streaming, and transcoding responsibilities are separated behind explicit contracts." },
+        { "type": "pipeline", "title": "Asynchronous Media Pipeline", "description": "MinIO-backed storage, RabbitMQ jobs, and FFmpeg workers form the planned processing path." },
+        { "type": "infrastructure", "title": "Reproducible Local Stack", "description": "Docker Compose provisions PostgreSQL, Redis, MinIO, RabbitMQ, application services, and health checks." },
+        { "type": "ci", "title": "CI & Migration Safety", "description": "GitHub Actions covers builds, tests, security checks, image builds, Compose validation, and Flyway schema verification." }
+      ]
+    }
+  ]
+}

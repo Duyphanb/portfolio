@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Self-hosted video-on-demand platform</title>
+  <desc id="desc">A dark editorial infrastructure illustration showing upload, storage, queue, FFmpeg worker, and streaming delivery.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0B0C"/>
+      <stop offset="1" stop-color="#16120f"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="30%" cy="70%" r="70%">
+      <stop offset="0" stop-color="#E07A5F" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#E07A5F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg2)"/>
+  <rect width="1200" height="720" fill="url(#glow2)"/>
+  <g font-family="Arial, sans-serif">
+    <text x="64" y="88" fill="#C5A880" font-size="18" letter-spacing="4">SELF-HOSTED PLATFORM · IN PROGRESS</text>
+    <text x="64" y="132" fill="#fff" font-size="40" font-weight="700">Video-on-Demand Engineering</text>
+    <g transform="translate(72 260)">
+      <g fill="#131315" stroke="#ffffff" stroke-opacity=".1">
+        <rect x="0" y="0" width="180" height="150" rx="8"/>
+        <rect x="240" y="0" width="180" height="150" rx="8"/>
+        <rect x="480" y="0" width="180" height="150" rx="8"/>
+        <rect x="720" y="0" width="180" height="150" rx="8"/>
+        <rect x="960" y="0" width="130" height="150" rx="8"/>
+      </g>
+      <g fill="none" stroke="#C5A880" stroke-opacity=".5" stroke-width="2">
+        <path d="M180 75h60M420 75h60M660 75h60M900 75h60"/>
+      </g>
+      <g fill="#777" font-size="14">
+        <text x="22" y="35">01 · INGEST</text><text x="262" y="35">02 · STORAGE</text><text x="502" y="35">03 · QUEUE</text><text x="742" y="35">04 · WORKER</text><text x="982" y="35">05 · SERVE</text>
+      </g>
+      <g fill="#fff" font-size="23" font-weight="700">
+        <text x="22" y="82">Spring API</text><text x="262" y="82">MinIO</text><text x="502" y="82">RabbitMQ</text><text x="742" y="82">FFmpeg</text><text x="982" y="82">Stream</text>
+      </g>
+      <g fill="#9b9b9f" font-size="14">
+        <text x="22" y="112">Upload contract</text><text x="262" y="112">Object storage</text><text x="502" y="112">Async jobs</text><text x="742" y="112">Transcoding</text><text x="982" y="112">Playback</text>
+      </g>
+    </g>
+    <g transform="translate(72 500)">
+      <rect width="1090" height="92" rx="8" fill="#131315" stroke="#C5A880" stroke-opacity=".25"/>
+      <text x="24" y="34" fill="#C5A880" font-size="15">DELIVERY BASELINE</text>
+      <text x="24" y="65" fill="#c8c8ca" font-size="17">Docker Compose · GitHub Actions · Flyway · PostgreSQL · Redis · Health Checks</text>
+    </g>
+  </g>
+</svg>
